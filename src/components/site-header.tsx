@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router';
 import { Phone, Menu, X, ArrowUpRight, CalendarDays } from 'lucide-react';
+import { additionalContactPhones, phoneHref, phoneNumber } from '@/data/healthcare';
 
 const NAV_ITEMS = [
 	{ to: '/', label: 'Home' },
@@ -31,10 +32,19 @@ export function SiteHeader() {
 			<div className="utility">
 				<div className="wide">
 					<span>Occupational health. Clinical excellence. One trusted partner.</span>
-					<a href="tel:+919099941978">
-						<span className="live-dot" />
-						24x7 Emergency: +91 9099941978 <Phone size={13} />
-					</a>
+					<div className="utility-phones">
+						<a href={phoneHref}>
+							<span className="live-dot" />
+							24x7 Emergency: {phoneNumber} <Phone size={13} />
+						</a>
+						{additionalContactPhones.length > 0 && (
+							<div className="utility-extra-phones">
+								{additionalContactPhones.map(({ href, number }) => (
+									<a key={href} href={href}>{number}</a>
+								))}
+							</div>
+						)}
+					</div>
 				</div>
 			</div>
 			<div className="brand-row wide">
