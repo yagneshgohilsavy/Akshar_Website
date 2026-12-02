@@ -1,6 +1,18 @@
 export const heroImage = '/images/hero-doctor.png';
 export const clinicImage = '/images/clinic-care.png';
 export const address = 'Shop No. 38/39, New Shakti Arcade, Vitthalapur - 382130, Mandal, Ahmedabad, Gujarat.';
+export const phoneNumber = '+91 9099941978';
+const toPhoneHref = (number: string) => `tel:${number.replace(/[^+\d]/g, '')}`;
+export const phoneHref = toPhoneHref(phoneNumber);
+const additionalPhoneSlots = [
+  { number: '', name: '' }, // Second number (+91 XXXXX XXXXX) and optional name.
+  { number: '', name: '' }, // Third number (+91 XXXXX XXXXX) and optional name.
+];
+
+export const additionalContactPhones = additionalPhoneSlots
+  .map(({ number, name }) => ({ number: number.trim(), name: name.trim() }))
+  .filter(({ number }) => number)
+  .map(contact => ({ ...contact, href: toPhoneHref(contact.number) }));
 export const catalogueImages: Record<string, string> = {
  'Specialized Biomarker Diagnostic Screening': '/images/biomarker-screening.png',
  'Urgent Care Illness Consultation': '/images/urgent-care.png',

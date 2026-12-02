@@ -266,6 +266,33 @@
     gap: 9px
 }
 
+.utility-phones {
+    display: grid;
+    justify-items: center;
+    gap: 2px;
+    padding-block: 5px;
+}
+
+.utility-extra-phones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    color: #bed0e1;
+}
+
+.utility-extra-phones a + a::before {
+    content: '·';
+}
+
+.footer-grid .footer-extra-phone {
+    padding-inline-start: 25px;
+}
+
+.footer-contact-name {
+    color: #a9bfd5;
+}
+
 .site-header {
     background: var(--white)
 }
