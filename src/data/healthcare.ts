@@ -1,12 +1,12 @@
 export const heroImage = '/images/hero-doctor.png';
 export const clinicImage = '/images/clinic-care.png';
 export const address = 'Shop No. 38/39, New Shakti Arcade, Vitthalapur - 382130, Mandal, Ahmedabad, Gujarat.';
-export const phoneNumber = '+91 9099941978';
+export const phoneNumber = '+91 8490891188';
 const toPhoneHref = (number: string) => `tel:${number.replace(/[^+\d]/g, '')}`;
 export const phoneHref = toPhoneHref(phoneNumber);
 const additionalPhoneSlots = [
-  { number: '', name: '' }, // Second number (+91 XXXXX XXXXX) and optional name.
-  { number: '', name: '' }, // Third number (+91 XXXXX XXXXX) and optional name.
+  { number: '+91 9099941978', name: 'Kalpesh Doshi' }, // Second number (+91 XXXXX XXXXX) and optional name.
+  { number: '+91 9904194903', name: 'Sandip Amodwala' }, // Third number (+91 XXXXX XXXXX) and optional name.
 ];
 
 export const additionalContactPhones = additionalPhoneSlots
