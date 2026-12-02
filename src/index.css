@@ -1136,6 +1136,14 @@
     color: var(--navy)
 }
 
+.contact-extra-phones {
+    margin-top: 8px;
+}
+
+.contact-phone.contact-phone-secondary {
+    font-size: 16px;
+}
+
 .enquiry-form {
     background: var(--white);
     padding: 30px;
