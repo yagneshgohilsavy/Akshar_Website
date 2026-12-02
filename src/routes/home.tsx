@@ -3,7 +3,6 @@ import { seo } from '@/lib/seo';
 import { Hero } from '@/components/home/hero';
 import { TrustPillars } from '@/components/home/trust-pillars';
 import { Departments } from '@/components/home/departments';
-import { PackagesPreview } from '@/components/home/packages-preview';
 import { heroImage, address } from '@/data/healthcare';
 
 export function meta({ matches, location }: Route.MetaArgs) {
@@ -39,7 +38,6 @@ export default function HomePage() {
 			<Hero />
 			<TrustPillars />
 			<Departments />
-			<PackagesPreview />
 		</main>
 	);
 }

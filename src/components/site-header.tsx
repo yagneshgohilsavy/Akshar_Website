@@ -8,7 +8,6 @@ const NAV_ITEMS = [
 	{ to: '/whyakshar', label: 'Why Akshar' },
 	{ to: '/clinic', label: 'Clinic & Day Care' },
 	{ to: '/compliance', label: 'Turnkey OHC & Factory Compliance' },
-	{ to: '/health-packages', label: 'Health Packages' },
 	{ to: '/branches', label: 'Branches' },
 	{ to: '/contact', label: 'Contact Us' },
 ];
@@ -21,11 +20,8 @@ export function SiteHeader() {
 		if (to === '/') {
 			return location.pathname === '/' || location.pathname === '';
 		}
-		if (to === '/health-packages') {
-			return location.pathname.startsWith('/health-packages') || location.pathname.startsWith('/product');
-		}
 		if (to === '/contact') {
-			return location.pathname.startsWith('/contact') || location.pathname === '/enquiry';
+			return location.pathname.startsWith('/contact');
 		}
 		return location.pathname === to || location.pathname.startsWith(to + '/');
 	};
@@ -59,8 +55,8 @@ export function SiteHeader() {
 					Healthcare for your people.<br />
 					<strong>Confidence for your enterprise.</strong>
 				</div>
-				<Link to="/health-packages" className="button small">
-					<CalendarDays size={17} /> Book Appointment <ArrowUpRight size={16} />
+				<Link to="/contact" className="button small">
+					<CalendarDays size={17} /> Request Appointment <ArrowUpRight size={16} />
 				</Link>
 				<button
 					className="mobile-toggle"

@@ -8,7 +8,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
 		{
 			title: 'Contact Us | Akshar Healthcare and OHC Private Limited',
 			description:
-				'Get in touch with Akshar Healthcare for clinical appointments, health package enquiries, or turnkey industrial OHC consultation in Vitthalapur, Gujarat.',
+				'Get in touch with Akshar Healthcare for clinical appointments, diagnostic enquiries, or turnkey industrial OHC consultation in Vitthalapur, Gujarat.',
 		}
 	);
 }
