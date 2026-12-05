@@ -1217,6 +1217,46 @@ textarea::placeholder {
     gap: 0 17px
 }
 
+.enquiry-phone-field {
+    min-width: 0;
+    margin: 0 0 17px;
+    padding: 0;
+    border: 0;
+}
+
+.enquiry-phone-field legend {
+    margin-bottom: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.enquiry-phone-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 7px;
+}
+
+.enquiry-phone-hint,
+.enquiry-field-error {
+    display: block;
+    font-size: 12px;
+}
+
+.enquiry-phone-hint,
+.enquiry-phone-field .enquiry-field-error {
+    margin-top: 5px;
+}
+
+.enquiry-field-error {
+    color: #a42029;
+}
+
+.enquiry-form [aria-invalid='true'] {
+    outline: 2px solid #b4232d;
+    outline-offset: 1px;
+}
+
 .consent {
     display: flex;
     flex-direction: row;
